@@ -1,0 +1,1 @@
+Demo project to manage AWS ec2 instance snapshots
